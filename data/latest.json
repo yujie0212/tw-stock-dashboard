@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T20:15:54+08:00",
+  "generated_at": "2026-12-04T08:10:03+08:00",
   "trade_date": "2026-12-03",
   "universe_count": 1984,
   "channel": "test",
   "pipeline": {
     "status": "done",
-    "finished_at": "20:15",
+    "finished_at": "08:10",
     "error": null
   },
   "strategies": {
@@ -213,9 +213,9 @@
       "dealer": null
     },
     "margin": {
-      "date": "2026-12-02",
-      "balance_100m": 5654.3,
-      "change_100m": 3.6
+      "date": "2026-12-03",
+      "balance_100m": 5717.5,
+      "change_100m": 63.2
     },
     "fx": {
       "date": "2026-12-02",
@@ -379,18 +379,12 @@
       "time": "08:07",
       "name": "盤前訊息",
       "detail": "備援 08:29",
-      "status": "done"
+      "status": "sent"
     },
     {
       "time": "18:45",
       "name": "收盤後流程",
       "detail": "抓行情、法人、指數 → 選股 → 推播",
-      "status": "done"
-    },
-    {
-      "time": "明日",
-      "name": "盤前訊息",
-      "detail": "08:07，備援 08:29",
       "status": "scheduled"
     }
   ],

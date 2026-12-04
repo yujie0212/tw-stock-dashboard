@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T08:30:08+08:00",
-  "trade_date": "2026-12-03",
+  "generated_at": "2026-12-04T20:15:49+08:00",
+  "trade_date": "2026-12-04",
   "universe_count": 1984,
   "channel": "test",
   "pipeline": {
     "status": "done",
-    "finished_at": "08:30",
+    "finished_at": "20:15",
     "error": null
   },
   "strategies": {
@@ -34,14 +34,10 @@
   },
   "market": {
     "taiex": {
-      "close": 42043.09,
-      "change": 791.08,
-      "change_pct": 1.92,
+      "close": 40963.46,
+      "change": -1079.63,
+      "change_pct": -2.57,
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 41574.72
-        },
         {
           "date": "2026-11-06",
           "close": 39701.64
@@ -117,18 +113,18 @@
         {
           "date": "2026-12-03",
           "close": 42043.09
+        },
+        {
+          "date": "2026-12-04",
+          "close": 40963.46
         }
       ]
     },
     "otc": {
-      "close": 324.92,
-      "change": 14.0,
-      "change_pct": 4.5,
+      "close": 317.9,
+      "change": -7.02,
+      "change_pct": -2.16,
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 321.47
-        },
         {
           "date": "2026-11-06",
           "close": 304.02
@@ -204,6 +200,10 @@
         {
           "date": "2026-12-03",
           "close": 324.92
+        },
+        {
+          "date": "2026-12-04",
+          "close": 317.9
         }
       ]
     },
@@ -218,9 +218,9 @@
       "change_100m": 63.2
     },
     "fx": {
-      "date": "2026-12-02",
-      "usd_twd": 32.991,
-      "usd_twd_change_pct": 0.15
+      "date": "2026-12-03",
+      "usd_twd": 32.946,
+      "usd_twd_change_pct": -0.14
     },
     "big_holder_week": "2026-11-27"
   },
@@ -379,12 +379,18 @@
       "time": "08:07",
       "name": "盤前訊息",
       "detail": "備援 08:29",
-      "status": "sent"
+      "status": "done"
     },
     {
       "time": "18:45",
       "name": "收盤後流程",
       "detail": "抓行情、法人、指數 → 選股 → 推播",
+      "status": "done"
+    },
+    {
+      "time": "明日",
+      "name": "盤前訊息",
+      "detail": "08:07，備援 08:29",
       "status": "scheduled"
     }
   ],

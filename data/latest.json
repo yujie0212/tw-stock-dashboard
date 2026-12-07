@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T08:11:49+08:00",
+  "generated_at": "2026-12-07T08:30:59+08:00",
   "trade_date": "2026-12-04",
   "universe_count": 1984,
   "channel": "test",
   "pipeline": {
     "status": "done",
-    "finished_at": "08:11",
+    "finished_at": "08:30",
     "error": null
   },
   "strategies": {
@@ -213,9 +213,9 @@
       "dealer": null
     },
     "margin": {
-      "date": "2026-12-03",
-      "balance_100m": 5717.5,
-      "change_100m": 63.2
+      "date": "2026-12-04",
+      "balance_100m": 5706.1,
+      "change_100m": -11.3
     },
     "fx": {
       "date": "2026-12-04",

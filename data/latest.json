@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T08:29:55+08:00",
+  "generated_at": "2026-12-11T18:45:53+08:00",
   "trade_date": "2026-12-11",
   "universe_count": null,
   "channel": "test",
   "pipeline": {
     "status": "failed",
     "finished_at": null,
-    "error": "流程結果無法解析"
+    "error": "S3 條件寫入衝突；拒絕覆蓋"
   },
   "strategies": {
     "short": {
@@ -212,6 +212,12 @@
       "time": "18:45",
       "name": "收盤後流程",
       "detail": "抓行情、法人、指數 → 選股 → 推播",
+      "status": "failed"
+    },
+    {
+      "time": "明日",
+      "name": "盤前訊息",
+      "detail": "08:07，備援 08:29",
       "status": "scheduled"
     }
   ],

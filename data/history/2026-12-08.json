@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T20:15:43+08:00",
+  "generated_at": "2026-12-13T23:21:24+08:00",
   "trade_date": "2026-12-08",
   "universe_count": null,
   "channel": "test",
   "pipeline": {
     "status": "failed",
     "finished_at": null,
-    "error": "S3 條件寫入衝突；拒絕覆蓋"
+    "error": "即時市場狀態只可在當日台北 18:00 後取得；不能重建歷史"
   },
   "strategies": {
     "short": {

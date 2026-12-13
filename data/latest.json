@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T23:17:12+08:00",
-  "trade_date": "2026-12-07",
+  "generated_at": "2026-12-13T23:21:24+08:00",
+  "trade_date": "2026-12-08",
   "universe_count": null,
   "channel": "test",
   "pipeline": {
@@ -206,7 +206,7 @@
       "time": "08:07",
       "name": "盤前訊息",
       "detail": "備援 08:29",
-      "status": "done"
+      "status": "failed"
     },
     {
       "time": "18:45",

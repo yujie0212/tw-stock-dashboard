@@ -1,27 +1,89 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T20:21:18+08:00",
+  "generated_at": "2026-12-15T20:42:09+08:00",
   "trade_date": "2026-12-15",
-  "universe_count": null,
+  "universe_count": 1984,
   "channel": "test",
   "pipeline": {
     "status": "failed",
     "finished_at": null,
-    "error": "工作 DB 已存在，請使用新的工作目錄保留故障現場"
+    "error": "discord_rejected_check_webhook_and_channel"
   },
   "strategies": {
     "short": {
       "label": "短線",
       "status": "active",
-      "holding": null,
-      "note": "今日報告未產生",
-      "picks": []
+      "holding": "1–5 個交易日",
+      "note": null,
+      "picks": [
+        {
+          "code": "7767",
+          "name": "仁大資訊",
+          "close": 82.9,
+          "change_pct": 9.95,
+          "reason": "收盤高於前 20 日最高價 7.5%，5 日均量為 20 日的 1.6 倍",
+          "tags": [
+            "外資連 2 買"
+          ],
+          "big_holder_pct": 46.44,
+          "big_holder_week_change": -0.15
+        },
+        {
+          "code": "6874",
+          "name": "倍力",
+          "close": 83.2,
+          "change_pct": 9.91,
+          "reason": "收盤高於前 20 日最高價 2.8%，5 日均量為 20 日的 1.7 倍",
+          "tags": [
+            "外資連 2 買"
+          ],
+          "big_holder_pct": 41.73,
+          "big_holder_week_change": 0.0
+        },
+        {
+          "code": "6221",
+          "name": "晉泰",
+          "close": 50.1,
+          "change_pct": 9.99,
+          "reason": "收盤高於前 20 日最高價 10.0%，5 日均量為 20 日的 1.2 倍",
+          "tags": [
+            "外資連 4 買"
+          ],
+          "big_holder_pct": 73.09,
+          "big_holder_week_change": 0.3
+        },
+        {
+          "code": "6231",
+          "name": "系微",
+          "close": 198.0,
+          "change_pct": 7.61,
+          "reason": "收盤高於前 20 日最高價 2.3%，5 日均量為 20 日的 1.6 倍",
+          "tags": [
+            "外資連 2 買",
+            "投信連 2 買"
+          ],
+          "big_holder_pct": 22.3,
+          "big_holder_week_change": 0.0
+        },
+        {
+          "code": "4198",
+          "name": "欣大健康",
+          "close": 68.8,
+          "change_pct": 5.04,
+          "reason": "收盤高於前 20 日最高價 5.0%，5 日均量為 20 日的 1.2 倍",
+          "tags": [
+            "外資賣超"
+          ],
+          "big_holder_pct": 75.77,
+          "big_holder_week_change": 0.0
+        }
+      ]
     },
     "swing": {
       "label": "波段",
       "status": "active",
-      "holding": null,
-      "note": "今日報告未產生",
+      "holding": "1–4 週",
+      "note": null,
       "picks": []
     },
     "long": {
@@ -34,22 +96,191 @@
   },
   "market": {
     "taiex": {
-      "close": null,
-      "change": null,
-      "change_pct": null,
-      "history": []
+      "close": 36102.06,
+      "change": -926.11,
+      "change_pct": -2.5,
+      "history": [
+        {
+          "date": "2026-11-18",
+          "close": 40194.91
+        },
+        {
+          "date": "2026-11-19",
+          "close": 38426.89
+        },
+        {
+          "date": "2026-11-20",
+          "close": 36033.29
+        },
+        {
+          "date": "2026-11-23",
+          "close": 36811.89
+        },
+        {
+          "date": "2026-11-24",
+          "close": 40122.35
+        },
+        {
+          "date": "2026-11-25",
+          "close": 38195.43
+        },
+        {
+          "date": "2026-11-26",
+          "close": 39151.81
+        },
+        {
+          "date": "2026-11-27",
+          "close": 39308.08
+        },
+        {
+          "date": "2026-11-30",
+          "close": 41119.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 41540.04
+        },
+        {
+          "date": "2026-12-02",
+          "close": 41252.01
+        },
+        {
+          "date": "2026-12-03",
+          "close": 42043.09
+        },
+        {
+          "date": "2026-12-04",
+          "close": 40963.46
+        },
+        {
+          "date": "2026-12-07",
+          "close": 38886.28
+        },
+        {
+          "date": "2026-12-08",
+          "close": 38976.81
+        },
+        {
+          "date": "2026-12-09",
+          "close": 38633.29
+        },
+        {
+          "date": "2026-12-10",
+          "close": 38880.12
+        },
+        {
+          "date": "2026-12-11",
+          "close": 36814.39
+        },
+        {
+          "date": "2026-12-14",
+          "close": 37028.17
+        },
+        {
+          "date": "2026-12-15",
+          "close": 36102.06
+        }
+      ]
     },
     "otc": {
-      "close": null,
-      "change": null,
-      "change_pct": null,
-      "history": []
+      "close": 280.77,
+      "change": -6.21,
+      "change_pct": -2.16,
+      "history": [
+        {
+          "date": "2026-11-18",
+          "close": 307.55
+        },
+        {
+          "date": "2026-11-19",
+          "close": 285.33
+        },
+        {
+          "date": "2026-11-20",
+          "close": 263.31
+        },
+        {
+          "date": "2026-11-23",
+          "close": 270.9
+        },
+        {
+          "date": "2026-11-24",
+          "close": 293.23
+        },
+        {
+          "date": "2026-11-25",
+          "close": 275.97
+        },
+        {
+          "date": "2026-11-26",
+          "close": 289.84
+        },
+        {
+          "date": "2026-11-27",
+          "close": 285.77
+        },
+        {
+          "date": "2026-11-30",
+          "close": 303.09
+        },
+        {
+          "date": "2026-12-01",
+          "close": 317.46
+        },
+        {
+          "date": "2026-12-02",
+          "close": 310.92
+        },
+        {
+          "date": "2026-12-03",
+          "close": 324.92
+        },
+        {
+          "date": "2026-12-04",
+          "close": 317.9
+        },
+        {
+          "date": "2026-12-07",
+          "close": 300.13
+        },
+        {
+          "date": "2026-12-08",
+          "close": 304.39
+        },
+        {
+          "date": "2026-12-09",
+          "close": 302.13
+        },
+        {
+          "date": "2026-12-10",
+          "close": 310.27
+        },
+        {
+          "date": "2026-12-11",
+          "close": 290.7
+        },
+        {
+          "date": "2026-12-14",
+          "close": 286.98
+        },
+        {
+          "date": "2026-12-15",
+          "close": 280.77
+        }
+      ]
     },
     "institutional": {
       "foreign": null,
       "trust": null,
       "dealer": null
-    }
+    },
+    "margin": {
+      "date": "2026-12-14",
+      "balance_100m": 5495.0,
+      "change_100m": -59.8
+    },
+    "fx": null,
+    "big_holder_week": "2026-12-11"
   },
   "validation": {
     "status": "failed",

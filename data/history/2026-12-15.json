@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T18:51:15+08:00",
+  "generated_at": "2026-12-15T20:21:18+08:00",
   "trade_date": "2026-12-15",
   "universe_count": null,
   "channel": "test",
   "pipeline": {
     "status": "failed",
     "finished_at": null,
-    "error": "input_incomplete"
+    "error": "工作 DB 已存在，請使用新的工作目錄保留故障現場"
   },
   "strategies": {
     "short": {

@@ -1,0 +1,497 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-17T19:08:08+08:00",
+  "trade_date": "2026-12-17",
+  "universe_count": 1984,
+  "channel": "test",
+  "pipeline": {
+    "status": "done",
+    "finished_at": "19:08",
+    "error": null
+  },
+  "strategies": {
+    "short": {
+      "label": "短線",
+      "status": "active",
+      "holding": "1–5 個交易日",
+      "note": null,
+      "picks": [
+        {
+          "code": "1795",
+          "name": "美時",
+          "close": 168.0,
+          "change_pct": 9.8,
+          "reason": "收盤高於前 20 日最高價 9.1%，5 日均量為 20 日的 2.5 倍",
+          "tags": [
+            "外資連 5 買",
+            "投信賣超"
+          ],
+          "big_holder_pct": 52.95,
+          "big_holder_week_change": 0.07
+        },
+        {
+          "code": "3594",
+          "name": "磐儀",
+          "close": 49.3,
+          "change_pct": 9.92,
+          "reason": "收盤高於前 20 日最高價 8.1%，5 日均量為 20 日的 3.2 倍",
+          "tags": [
+            "外資買超"
+          ],
+          "big_holder_pct": 42.08,
+          "big_holder_week_change": -0.07
+        },
+        {
+          "code": "1591",
+          "name": "駿吉-KY",
+          "close": 51.7,
+          "change_pct": 9.88,
+          "reason": "收盤高於前 20 日最高價 8.6%，5 日均量為 20 日的 2.2 倍",
+          "tags": [
+            "外資連 2 買"
+          ],
+          "big_holder_pct": 14.7,
+          "big_holder_week_change": -0.02
+        },
+        {
+          "code": "6231",
+          "name": "系微",
+          "close": 239.0,
+          "change_pct": 9.89,
+          "reason": "收盤高於前 20 日最高價 9.9%，5 日均量為 20 日的 2.0 倍",
+          "tags": [
+            "外資買超"
+          ],
+          "big_holder_pct": 22.3,
+          "big_holder_week_change": 0.0
+        },
+        {
+          "code": "5258",
+          "name": "虹堡",
+          "close": 51.8,
+          "change_pct": 9.98,
+          "reason": "收盤高於前 20 日最高價 5.2%，5 日均量為 20 日的 2.3 倍",
+          "tags": [
+            "外資連 4 買"
+          ],
+          "big_holder_pct": 39.14,
+          "big_holder_week_change": 0.0
+        }
+      ]
+    },
+    "swing": {
+      "label": "波段",
+      "status": "active",
+      "holding": "1–4 週",
+      "note": null,
+      "picks": []
+    },
+    "long": {
+      "label": "中長線",
+      "status": "paused",
+      "holding": null,
+      "note": "暫停正式推播：季財報資料與研究驗證完成前不提供此策略名單",
+      "picks": []
+    }
+  },
+  "market": {
+    "taiex": {
+      "close": 38267.23,
+      "change": 1400.71,
+      "change_pct": 3.8,
+      "history": [
+        {
+          "date": "2026-11-20",
+          "close": 36033.29
+        },
+        {
+          "date": "2026-11-23",
+          "close": 36811.89
+        },
+        {
+          "date": "2026-11-24",
+          "close": 40122.35
+        },
+        {
+          "date": "2026-11-25",
+          "close": 38195.43
+        },
+        {
+          "date": "2026-11-26",
+          "close": 39151.81
+        },
+        {
+          "date": "2026-11-27",
+          "close": 39308.08
+        },
+        {
+          "date": "2026-11-30",
+          "close": 41119.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 41540.04
+        },
+        {
+          "date": "2026-12-02",
+          "close": 41252.01
+        },
+        {
+          "date": "2026-12-03",
+          "close": 42043.09
+        },
+        {
+          "date": "2026-12-04",
+          "close": 40963.46
+        },
+        {
+          "date": "2026-12-07",
+          "close": 38886.28
+        },
+        {
+          "date": "2026-12-08",
+          "close": 38976.81
+        },
+        {
+          "date": "2026-12-09",
+          "close": 38633.29
+        },
+        {
+          "date": "2026-12-10",
+          "close": 38880.12
+        },
+        {
+          "date": "2026-12-11",
+          "close": 36814.39
+        },
+        {
+          "date": "2026-12-14",
+          "close": 37028.17
+        },
+        {
+          "date": "2026-12-15",
+          "close": 36102.06
+        },
+        {
+          "date": "2026-12-16",
+          "close": 36866.52
+        },
+        {
+          "date": "2026-12-17",
+          "close": 38267.23
+        }
+      ]
+    },
+    "otc": {
+      "close": 303.62,
+      "change": 12.7,
+      "change_pct": 4.37,
+      "history": [
+        {
+          "date": "2026-11-20",
+          "close": 263.31
+        },
+        {
+          "date": "2026-11-23",
+          "close": 270.9
+        },
+        {
+          "date": "2026-11-24",
+          "close": 293.23
+        },
+        {
+          "date": "2026-11-25",
+          "close": 275.97
+        },
+        {
+          "date": "2026-11-26",
+          "close": 289.84
+        },
+        {
+          "date": "2026-11-27",
+          "close": 285.77
+        },
+        {
+          "date": "2026-11-30",
+          "close": 303.09
+        },
+        {
+          "date": "2026-12-01",
+          "close": 317.46
+        },
+        {
+          "date": "2026-12-02",
+          "close": 310.92
+        },
+        {
+          "date": "2026-12-03",
+          "close": 324.92
+        },
+        {
+          "date": "2026-12-04",
+          "close": 317.9
+        },
+        {
+          "date": "2026-12-07",
+          "close": 300.13
+        },
+        {
+          "date": "2026-12-08",
+          "close": 304.39
+        },
+        {
+          "date": "2026-12-09",
+          "close": 302.13
+        },
+        {
+          "date": "2026-12-10",
+          "close": 310.27
+        },
+        {
+          "date": "2026-12-11",
+          "close": 290.7
+        },
+        {
+          "date": "2026-12-14",
+          "close": 286.98
+        },
+        {
+          "date": "2026-12-15",
+          "close": 280.77
+        },
+        {
+          "date": "2026-12-16",
+          "close": 290.92
+        },
+        {
+          "date": "2026-12-17",
+          "close": 303.62
+        }
+      ]
+    },
+    "institutional": {
+      "foreign": null,
+      "trust": null,
+      "dealer": null
+    },
+    "margin": {
+      "date": "2026-12-16",
+      "balance_100m": 5475.6,
+      "change_100m": 9.2
+    },
+    "fx": {
+      "date": "2026-12-16",
+      "usd_twd": 33.098,
+      "usd_twd_change_pct": -0.06
+    },
+    "big_holder_week": "2026-12-11"
+  },
+  "validation": {
+    "status": "failed",
+    "note": null,
+    "rules": [
+      "每段期間、每個持有天數都要通過，策略才算通過",
+      "每段至少 30 筆完整結果（其中至少 30 筆可和大盤比較）",
+      "扣除手續費與證交稅後，平均報酬大於 0",
+      "平均超額報酬（減去大盤）大於 0"
+    ],
+    "strategies": {
+      "short": {
+        "label": "短線",
+        "status": "failed",
+        "periods": [
+          {
+            "label": "2023 H2–2024 · 1 日",
+            "excess_return_pct": -0.93,
+            "net_return_pct": -0.87,
+            "samples": 1718,
+            "passed": false
+          },
+          {
+            "label": "2023 H2–2024 · 3 日",
+            "excess_return_pct": -0.82,
+            "net_return_pct": -0.65,
+            "samples": 1693,
+            "passed": false
+          },
+          {
+            "label": "2023 H2–2024 · 5 日",
+            "excess_return_pct": -0.73,
+            "net_return_pct": -0.47,
+            "samples": 1672,
+            "passed": false
+          },
+          {
+            "label": "2025 · 1 日",
+            "excess_return_pct": -0.8,
+            "net_return_pct": -0.75,
+            "samples": 1106,
+            "passed": false
+          },
+          {
+            "label": "2025 · 3 日",
+            "excess_return_pct": -0.82,
+            "net_return_pct": -0.68,
+            "samples": 1086,
+            "passed": false
+          },
+          {
+            "label": "2025 · 5 日",
+            "excess_return_pct": -0.59,
+            "net_return_pct": -0.37,
+            "samples": 1065,
+            "passed": false
+          },
+          {
+            "label": "2026 · 1 日",
+            "excess_return_pct": -0.84,
+            "net_return_pct": -0.6,
+            "samples": 791,
+            "passed": false
+          },
+          {
+            "label": "2026 · 3 日",
+            "excess_return_pct": -1.1,
+            "net_return_pct": -0.34,
+            "samples": 770,
+            "passed": false
+          },
+          {
+            "label": "2026 · 5 日",
+            "excess_return_pct": -1.0,
+            "net_return_pct": 0.2,
+            "samples": 754,
+            "passed": false
+          }
+        ]
+      },
+      "swing": {
+        "label": "波段",
+        "status": "failed",
+        "periods": [
+          {
+            "label": "2023 H2–2024 · 5 日",
+            "excess_return_pct": -0.63,
+            "net_return_pct": -0.32,
+            "samples": 1670,
+            "passed": false
+          },
+          {
+            "label": "2023 H2–2024 · 10 日",
+            "excess_return_pct": -0.43,
+            "net_return_pct": 0.21,
+            "samples": 1613,
+            "passed": false
+          },
+          {
+            "label": "2023 H2–2024 · 20 日",
+            "excess_return_pct": -0.51,
+            "net_return_pct": 1.03,
+            "samples": 1504,
+            "passed": false
+          },
+          {
+            "label": "2025 · 5 日",
+            "excess_return_pct": -1.24,
+            "net_return_pct": -1.18,
+            "samples": 1076,
+            "passed": false
+          },
+          {
+            "label": "2025 · 10 日",
+            "excess_return_pct": -1.7,
+            "net_return_pct": -1.36,
+            "samples": 1039,
+            "passed": false
+          },
+          {
+            "label": "2025 · 20 日",
+            "excess_return_pct": -1.05,
+            "net_return_pct": -0.33,
+            "samples": 962,
+            "passed": false
+          },
+          {
+            "label": "2026 · 5 日",
+            "excess_return_pct": -2.64,
+            "net_return_pct": -1.29,
+            "samples": 765,
+            "passed": false
+          },
+          {
+            "label": "2026 · 10 日",
+            "excess_return_pct": -1.73,
+            "net_return_pct": 1.34,
+            "samples": 709,
+            "passed": false
+          },
+          {
+            "label": "2026 · 20 日",
+            "excess_return_pct": -0.04,
+            "net_return_pct": 6.13,
+            "samples": 628,
+            "passed": false
+          }
+        ]
+      }
+    }
+  },
+  "schedule": [
+    {
+      "time": "08:07",
+      "name": "盤前訊息",
+      "detail": "備援 08:29",
+      "status": "done"
+    },
+    {
+      "time": "18:45",
+      "name": "收盤後流程",
+      "detail": "抓行情、法人、指數 → 選股 → 推播",
+      "status": "done"
+    },
+    {
+      "time": "明日",
+      "name": "盤前訊息",
+      "detail": "08:07，備援 08:29",
+      "status": "scheduled"
+    }
+  ],
+  "backfill": [
+    {
+      "name": "行情",
+      "status": "pending",
+      "done": null,
+      "total": null,
+      "unit": null,
+      "range": null,
+      "note": null
+    },
+    {
+      "name": "法人買賣超",
+      "status": "done",
+      "done": null,
+      "total": null,
+      "unit": null,
+      "range": "2025-09 → 2026-09",
+      "note": null
+    },
+    {
+      "name": "指數",
+      "status": "done",
+      "done": null,
+      "total": null,
+      "unit": null,
+      "range": "2023-01 → 2026-09",
+      "note": null
+    },
+    {
+      "name": "回測",
+      "status": "done",
+      "done": null,
+      "total": null,
+      "unit": null,
+      "range": "2023-07 → 2026-09",
+      "note": null
+    }
+  ]
+}

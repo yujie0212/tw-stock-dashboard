@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T08:30:22+08:00",
-  "trade_date": "2026-12-17",
+  "generated_at": "2026-12-18T19:09:29+08:00",
+  "trade_date": "2026-12-18",
   "universe_count": 1984,
   "channel": "test",
   "pipeline": {
     "status": "done",
-    "finished_at": "08:30",
+    "finished_at": "19:09",
     "error": null
   },
   "strategies": {
@@ -17,65 +17,65 @@
       "note": null,
       "picks": [
         {
-          "code": "1795",
-          "name": "美時",
-          "close": 168.0,
-          "change_pct": 9.8,
-          "reason": "收盤高於前 20 日最高價 9.1%，5 日均量為 20 日的 2.5 倍",
-          "tags": [
-            "外資連 5 買",
-            "投信賣超"
-          ],
-          "big_holder_pct": 52.95,
-          "big_holder_week_change": 0.07
-        },
-        {
-          "code": "3594",
-          "name": "磐儀",
-          "close": 49.3,
-          "change_pct": 9.92,
-          "reason": "收盤高於前 20 日最高價 8.1%，5 日均量為 20 日的 3.2 倍",
-          "tags": [
-            "外資買超"
-          ],
-          "big_holder_pct": 42.08,
-          "big_holder_week_change": -0.07
-        },
-        {
-          "code": "1591",
-          "name": "駿吉-KY",
-          "close": 51.7,
-          "change_pct": 9.88,
-          "reason": "收盤高於前 20 日最高價 8.6%，5 日均量為 20 日的 2.2 倍",
-          "tags": [
-            "外資連 2 買"
-          ],
-          "big_holder_pct": 14.7,
-          "big_holder_week_change": -0.02
-        },
-        {
           "code": "6231",
           "name": "系微",
-          "close": 239.0,
-          "change_pct": 9.89,
-          "reason": "收盤高於前 20 日最高價 9.9%，5 日均量為 20 日的 2.0 倍",
+          "close": 250.0,
+          "change_pct": 4.6,
+          "reason": "收盤高於前 20 日最高價 4.6%，5 日均量為 20 日的 2.5 倍",
           "tags": [
-            "外資買超"
+            "外資連 2 買",
+            "投信買超"
           ],
           "big_holder_pct": 22.3,
           "big_holder_week_change": 0.0
         },
         {
+          "code": "3147",
+          "name": "大綜",
+          "close": 396.5,
+          "change_pct": 9.99,
+          "reason": "收盤高於前 20 日最高價 10.0%，5 日均量為 20 日的 2.2 倍",
+          "tags": [
+            "外資連 3 買"
+          ],
+          "big_holder_pct": 47.31,
+          "big_holder_week_change": -0.05
+        },
+        {
+          "code": "4510",
+          "name": "高鋒",
+          "close": 42.35,
+          "change_pct": 9.43,
+          "reason": "收盤高於前 20 日最高價 9.1%，5 日均量為 20 日的 2.5 倍",
+          "tags": [
+            "外資賣超"
+          ],
+          "big_holder_pct": 31.05,
+          "big_holder_week_change": -0.01
+        },
+        {
           "code": "5258",
           "name": "虹堡",
-          "close": 51.8,
-          "change_pct": 9.98,
-          "reason": "收盤高於前 20 日最高價 5.2%，5 日均量為 20 日的 2.3 倍",
+          "close": 56.9,
+          "change_pct": 9.85,
+          "reason": "收盤高於前 20 日最高價 9.8%，5 日均量為 20 日的 2.6 倍",
           "tags": [
-            "外資連 4 買"
+            "外資連 5 買"
           ],
           "big_holder_pct": 39.14,
           "big_holder_week_change": 0.0
+        },
+        {
+          "code": "8050",
+          "name": "廣積",
+          "close": 64.9,
+          "change_pct": 9.81,
+          "reason": "收盤高於前 20 日最高價 8.3%，5 日均量為 20 日的 2.4 倍",
+          "tags": [
+            "外資連 3 買"
+          ],
+          "big_holder_pct": 36.53,
+          "big_holder_week_change": 0.73
         }
       ]
     },
@@ -96,14 +96,10 @@
   },
   "market": {
     "taiex": {
-      "close": 38267.23,
-      "change": 1400.71,
-      "change_pct": 3.8,
+      "close": 38437.38,
+      "change": 170.15,
+      "change_pct": 0.44,
       "history": [
-        {
-          "date": "2026-11-20",
-          "close": 36033.29
-        },
         {
           "date": "2026-11-23",
           "close": 36811.89
@@ -179,18 +175,18 @@
         {
           "date": "2026-12-17",
           "close": 38267.23
+        },
+        {
+          "date": "2026-12-18",
+          "close": 38437.38
         }
       ]
     },
     "otc": {
-      "close": 303.62,
-      "change": 12.7,
-      "change_pct": 4.37,
+      "close": 300.16,
+      "change": -3.46,
+      "change_pct": -1.14,
       "history": [
-        {
-          "date": "2026-11-20",
-          "close": 263.31
-        },
         {
           "date": "2026-11-23",
           "close": 270.9
@@ -266,6 +262,10 @@
         {
           "date": "2026-12-17",
           "close": 303.62
+        },
+        {
+          "date": "2026-12-18",
+          "close": 300.16
         }
       ]
     },
@@ -441,12 +441,18 @@
       "time": "08:07",
       "name": "盤前訊息",
       "detail": "備援 08:29",
-      "status": "sent"
+      "status": "done"
     },
     {
       "time": "18:45",
       "name": "收盤後流程",
       "detail": "抓行情、法人、指數 → 選股 → 推播",
+      "status": "done"
+    },
+    {
+      "time": "明日",
+      "name": "盤前訊息",
+      "detail": "08:07，備援 08:29",
       "status": "scheduled"
     }
   ],

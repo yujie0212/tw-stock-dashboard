@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T20:17:21+08:00",
+  "generated_at": "2026-12-21T08:11:26+08:00",
   "trade_date": "2026-12-18",
   "universe_count": 1984,
   "channel": "test",
   "pipeline": {
     "status": "done",
-    "finished_at": "20:17",
+    "finished_at": "08:11",
     "error": null
   },
   "strategies": {
@@ -38,8 +38,8 @@
           "tags": [
             "外資連 3 買"
           ],
-          "big_holder_pct": 47.31,
-          "big_holder_week_change": -0.05
+          "big_holder_pct": 47.27,
+          "big_holder_week_change": -0.04
         },
         {
           "code": "4510",
@@ -50,8 +50,8 @@
           "tags": [
             "外資賣超"
           ],
-          "big_holder_pct": 31.05,
-          "big_holder_week_change": -0.01
+          "big_holder_pct": 31.17,
+          "big_holder_week_change": 0.12
         },
         {
           "code": "5258",
@@ -62,8 +62,8 @@
           "tags": [
             "外資連 5 買"
           ],
-          "big_holder_pct": 39.14,
-          "big_holder_week_change": 0.0
+          "big_holder_pct": 40.92,
+          "big_holder_week_change": 1.78
         },
         {
           "code": "8050",
@@ -74,8 +74,8 @@
           "tags": [
             "外資連 3 買"
           ],
-          "big_holder_pct": 36.53,
-          "big_holder_week_change": 0.73
+          "big_holder_pct": 36.24,
+          "big_holder_week_change": -0.29
         }
       ]
     },
@@ -275,16 +275,16 @@
       "dealer": null
     },
     "margin": {
-      "date": "2026-12-17",
-      "balance_100m": 5537.1,
-      "change_100m": 61.6
+      "date": "2026-12-18",
+      "balance_100m": 5512.2,
+      "change_100m": -25.0
     },
     "fx": {
-      "date": "2026-12-17",
-      "usd_twd": 33.12,
-      "usd_twd_change_pct": 0.07
+      "date": "2026-12-18",
+      "usd_twd": 33.105,
+      "usd_twd_change_pct": -0.05
     },
-    "big_holder_week": "2026-12-11"
+    "big_holder_week": "2026-12-18"
   },
   "validation": {
     "status": "failed",
@@ -441,18 +441,12 @@
       "time": "08:07",
       "name": "盤前訊息",
       "detail": "備援 08:29",
-      "status": "done"
+      "status": "sent"
     },
     {
       "time": "18:45",
       "name": "收盤後流程",
       "detail": "抓行情、法人、指數 → 選股 → 推播",
-      "status": "done"
-    },
-    {
-      "time": "明日",
-      "name": "盤前訊息",
-      "detail": "08:07，備援 08:29",
       "status": "scheduled"
     }
   ],
